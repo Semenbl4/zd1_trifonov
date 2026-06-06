@@ -1,0 +1,14 @@
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\bin\Debug\net8.0\zd1_cat_trifonov.exe
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\bin\Debug\net8.0\zd1_cat_trifonov.deps.json
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\bin\Debug\net8.0\zd1_cat_trifonov.runtimeconfig.json
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\bin\Debug\net8.0\zd1_cat_trifonov.dll
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\bin\Debug\net8.0\zd1_cat_trifonov.pdb
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.AssemblyInfoInputs.cache
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.AssemblyInfo.cs
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.csproj.CoreCompileInputs.cache
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.dll
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\refint\zd1_cat_trifonov.dll
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.pdb
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\zd1_cat_trifonov.genruntimeconfig.cache
+C:\Users\st312-09\Desktop\zd1_cat_trifonov\zd1_cat_trifonov\obj\Debug\net8.0\ref\zd1_cat_trifonov.dll
